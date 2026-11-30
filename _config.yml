@@ -2,3 +2,30 @@ url: "https://jrhuebers.github.io"
 
 plugins:
   - jekyll-sitemap
+
+# Keep the sitemap to the main website: exclude everything, then opt pages back in.
+defaults:
+  - scope:
+      path: ""
+    values:
+      sitemap: false
+  - scope:
+      path: "index.html"
+    values:
+      sitemap: true
+  - scope:
+      path: "resources.html"
+    values:
+      sitemap: true
+  - scope:
+      path: "teaching.html"
+    values:
+      sitemap: true
+  - scope:
+      path: "bachelorarbeit.pdf"
+    values:
+      sitemap: true
+  - scope:
+      path: "masterarbeit.pdf"
+    values:
+      sitemap: true
