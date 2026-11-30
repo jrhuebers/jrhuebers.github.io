@@ -59,12 +59,13 @@ h4, h5, h6 {
 
 /* Logo standing in for a word: match the cap height of the text */
 .inline-logo {
-  height: 0.76em;
+  height: 0.752em;
   vertical-align: baseline;
+  margin-left: 0.1em;
 }
 
 /* Emblem placed next to a name: a bit taller than the text, centred on it */
 .inline-emblem {
-  height: 1.2em;
-  vertical-align: -0.25em;
+  height: 1.1em;
+  vertical-align: -0.12em;
 }
