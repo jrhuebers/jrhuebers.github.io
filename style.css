@@ -17,6 +17,7 @@
 body {
 
     font-family: 'Source Sans 3', sans-serif;
+    font-size: 17px;
     max-width: 80ch;
     margin: 2rem auto;
     padding: 1rem;
@@ -47,7 +48,7 @@ a {
 nav {
   display: flex;
   /*gap: 2em;*/
-  font-size: 1.2rem;
+  font-size: calc(1.2rem - 1px);
   margin-bottom: 1em;
   justify-content: space-between;
 }
@@ -77,10 +78,4 @@ h4, h5, h6 {
   height: 0.70em;
   vertical-align: baseline;
   margin-left: 0.1em;
-}
-
-/* Emblem placed next to a name: a bit taller than the text, centred on it */
-.inline-emblem {
-  height: 1.1em;
-  vertical-align: -0.12em;
 }
