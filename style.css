@@ -48,7 +48,8 @@ a {
 nav {
   display: flex;
   /*gap: 2em;*/
-  font-size: calc(1.2rem - 1px);
+  font-size: calc(1.2rem - 1px - 1pt);
+  font-variant-caps: small-caps;
   margin-bottom: 1em;
   justify-content: space-between;
 }
@@ -81,7 +82,7 @@ p {
 
 /* Logo standing in for a word: match the cap height of the text */
 .inline-logo {
-  height: 0.704em;
+  height: 0.705em;
   vertical-align: baseline;
   margin-left: 0.1em;
 }
