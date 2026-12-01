@@ -73,9 +73,15 @@ h4, h5, h6 {
   margin-bottom: 0.3em;
 }
 
+/* Justified paragraphs; hyphenation keeps the word gaps even */
+p {
+  text-align: justify;
+  hyphens: auto;
+}
+
 /* Logo standing in for a word: match the cap height of the text */
 .inline-logo {
-  height: 0.707em;
+  height: 0.704em;
   vertical-align: baseline;
   margin-left: 0.1em;
 }
