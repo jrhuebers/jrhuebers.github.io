@@ -75,7 +75,7 @@ h4, h5, h6 {
 
 /* Logo standing in for a word: match the cap height of the text */
 .inline-logo {
-  height: 0.70em;
+  height: 0.707em;
   vertical-align: baseline;
   margin-left: 0.1em;
 }
