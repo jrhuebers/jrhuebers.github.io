@@ -31,6 +31,11 @@ body {
 a {
     color: blue;
 }
+/* Thin hairline instead of the browser's bevelled default */
+hr {
+    border: none;
+    border-top: 1px solid #999;
+}
 
 /* Dark mode */
 @media (prefers-color-scheme: dark) {
@@ -42,6 +47,9 @@ a {
     a {
         color: #8AB4F8;
     }
+    hr {
+        border-top-color: #666;
+    }
 }
 
 /* Flexbox for the navigation line */
@@ -50,7 +58,7 @@ nav {
   /*gap: 2em;*/
   font-size: calc(1.2rem - 1px - 1pt);
   font-variant-caps: small-caps;
-  margin-bottom: 1em;
+  margin-bottom: 0.9em;
   justify-content: space-between;
 }
 
