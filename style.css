@@ -92,6 +92,12 @@ p {
   hyphens: auto;
 }
 
+/* Monospace fonts run large next to Source Sans: shrink to match its x-height */
+code {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+}
+
 /* Logo standing in for a word: match the cap height of the text */
 .inline-logo {
   height: 0.705em;
