@@ -100,7 +100,7 @@ code {
 
 /* Logo standing in for a word: match the cap height of the text */
 .inline-logo {
-  height: 0.705em;
+  height: 0.7em;
   vertical-align: baseline;
   margin-left: 0.1em;
 }
