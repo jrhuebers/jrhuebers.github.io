@@ -59,17 +59,21 @@ html {
 }
 body {
     margin: 2rem auto;
-    padding: 1.5rem 2rem 2rem;
+    /* bottom is smaller because the last paragraph brings its own 1em margin */
+    padding: 1.5rem 2rem 1rem;
     box-sizing: border-box;
     max-width: calc(80ch + 4rem);
     border-radius: 12px;
     box-shadow: 0 0 28px rgba(0, 0, 0, 0.10);
 }
+/* Dark mode: shadows don't show on black, so the card is lighter and outlined */
 @media (prefers-color-scheme: dark) {
     html {
         background: black;
     }
     body {
+        background: #1a1a1a;
+        border: 1px solid #333;
         box-shadow: none;
     }
 }
@@ -80,8 +84,14 @@ body {
     }
     body {
         padding: 1rem;
+        border: none;
         border-radius: 0;
         box-shadow: none;
+    }
+}
+@media (max-width: 800px) and (prefers-color-scheme: dark) {
+    body {
+        background: #111111;
     }
 }
 
