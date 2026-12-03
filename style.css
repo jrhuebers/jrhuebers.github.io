@@ -52,6 +52,39 @@ hr {
     }
 }
 
+/* Card layout: the column sits on a warm gray background.
+   To revert, delete this whole block (down to the phone rule). */
+html {
+    background: #eeece8;
+}
+body {
+    margin: 2rem auto;
+    padding: 1.5rem 2rem 2rem;
+    box-sizing: border-box;
+    max-width: calc(80ch + 4rem);
+    border-radius: 12px;
+    box-shadow: 0 0 28px rgba(0, 0, 0, 0.10);
+}
+@media (prefers-color-scheme: dark) {
+    html {
+        background: black;
+    }
+    body {
+        box-shadow: none;
+    }
+}
+/* Phones: no room for a frame, so the column fills the screen as before */
+@media (max-width: 800px) {
+    html {
+        background: none;
+    }
+    body {
+        padding: 1rem;
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
+
 /* Flexbox for the navigation line */
 nav {
   display: flex;
